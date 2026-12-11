@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![AI Motion Library: you record, the AI edits in your style](guia/assets/banner-en.jpg)](https://inematds.github.io/biblioteca-motion-ia/guia/en/)
+[![AI Motion Library: you record, the AI edits in your style](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-biblioteca-motion-ia/guia/en/)
 
 ## What it is
 
@@ -14,8 +14,8 @@ Claude or Codex subscription: you paste a request and the AI does the rest, aski
 
 ## 📖 User guide
 
-Full guide (landing page + step by step): **https://inematds.github.io/biblioteca-motion-ia/guia/en/** ·
-want to see it without installing? [open the styles tab](https://inematds.github.io/biblioteca-motion-ia/estilos.html) ·
+Full guide (landing page + step by step): **https://linnoff88-dev.github.io/arckhe-biblioteca-motion-ia/guia/en/** ·
+want to see it without installing? [open the styles tab](https://linnoff88-dev.github.io/arckhe-biblioteca-motion-ia/estilos.html) ·
 build from scratch: [PLAYBOOK.md](PLAYBOOK.md) (in Portuguese)
 
 You record yourself talking. The AI cuts, picks the right graphic for each idea, and assembles it all, **in your style**.
@@ -24,7 +24,7 @@ fill in, and render. This kit includes the ready-made library (13 templates), a 
 choose your look from 30 font pairings, 8 palettes, 5 backgrounds, and 5 cards, the **renderer** that outputs
 MP4, a speech-based **cutter**, and the 6 prompts for the AI to do all of this on your video.
 
-> Sister kit: [claude-edita-seu-video](https://github.com/inematds/claude-edita-seu-video) covers cutting,
+> Sister kit: [claude-edita-seu-video](https://github.com/linnoff88-dev/claude-edita-seu-video) covers cutting,
 > b-roll, and sound in detail. This one covers the graphics library and taste.
 
 ## Start by pasting this into Claude Code (or Codex), opened in this folder
@@ -100,4 +100,4 @@ or, at render time, `--dados dados.json`.
 
 ## License
 
-MIT. Open and free content — [INEMA.CLUB](https://inema.club).
+MIT. Open and free content — [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-biblioteca-motion-ia).

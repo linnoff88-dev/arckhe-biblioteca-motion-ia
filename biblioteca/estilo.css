@@ -1,7 +1,7 @@
 /* estilo.css — o "visual da casa". Tudo por variável: a aba estilos.html troca os valores. */
 :root {
   --bg: #0c0c10; --bg2: #17171f; --tinta: #f5f5f4; --suave: #a8a29e;
-  --acento: #FACC15; --acentoTinta: #1a1206; --bom: #22c55e; --ruim: #ef4444;
+  --acento: #6C67BD; --acentoTinta: #0a0a14; --bom: #22c55e; --ruim: #ef4444;
   --fonte-titulo: 'Sora', system-ui, sans-serif; --fonte-texto: 'Inter', system-ui, sans-serif;
   --margem: 120px;
 }

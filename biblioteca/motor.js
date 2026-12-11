@@ -34,18 +34,18 @@
   M.h = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
 
   // ---------- estilo ----------
-  // Estilo padrão = INEMA (escuro, Sora/Inter, amarelo). A aba estilos.html gera um estilo.js novo.
+  // Estilo padrão = ARCKHÉ AI (escuro, Sora/Inter, amarelo). A aba estilos.html gera um estilo.js novo.
   const PADRAO = {
-    paleta: 'inema', fundo: 'grao', cartao: 'elevado', fonteTitulo: 'Sora', fonteTexto: 'Inter', webcam: false,
+    paleta: 'arckhe', fundo: 'grao', cartao: 'elevado', fonteTitulo: 'Sora', fonteTexto: 'Inter', webcam: false,
   };
   M.PALETAS = {
-    inema:   { bg: '#0c0c10', bg2: '#17171f', tinta: '#f5f5f4', suave: '#a8a29e', acento: '#FACC15', acentoTinta: '#1a1206', bom: '#22c55e', ruim: '#ef4444', claro: false },
+    arckhe:   { bg: '#0c0c10', bg2: '#17171f', tinta: '#f5f5f4', suave: '#a8a29e', acento: '#6C67BD', acentoTinta: '#0a0a14', bom: '#22c55e', ruim: '#ef4444', claro: false },
     papel:   { bg: '#f4efe6', bg2: '#e9e2d4', tinta: '#1c1917', suave: '#57534e', acento: '#ea580c', acentoTinta: '#fff7ed', bom: '#15803d', ruim: '#b91c1c', claro: true },
     oceano:  { bg: '#06131f', bg2: '#0c2233', tinta: '#e0f2fe', suave: '#7dd3fc', acento: '#22D3EE', acentoTinta: '#03222b', bom: '#34d399', ruim: '#f87171', claro: false },
     menta:   { bg: '#07140f', bg2: '#0f241b', tinta: '#ecfdf5', suave: '#86efac', acento: '#10B981', acentoTinta: '#03140d', bom: '#4ade80', ruim: '#fb7185', claro: false },
     coral:   { bg: '#160b0d', bg2: '#2a1418', tinta: '#fff1f2', suave: '#fda4af', acento: '#FB7185', acentoTinta: '#2a0a10', bom: '#4ade80', ruim: '#f97316', claro: false },
     eletrico:{ bg: '#070b1a', bg2: '#101a3a', tinta: '#eef2ff', suave: '#a5b4fc', acento: '#2563EB', acentoTinta: '#ffffff', bom: '#22c55e', ruim: '#f43f5e', claro: false },
-    sinal:   { bg: '#111111', bg2: '#1d1d1d', tinta: '#fafafa', suave: '#a3a3a3', acento: '#EF4444', acentoTinta: '#ffffff', bom: '#22c55e', ruim: '#f59e0b', claro: false },
+    sinal:   { bg: '#111111', bg2: '#1d1d1d', tinta: '#fafafa', suave: '#a3a3a3', acento: '#EF4444', acentoTinta: '#ffffff', bom: '#22c55e', ruim: '#6C67BD', claro: false },
     giz:     { bg: '#fafaf9', bg2: '#ececea', tinta: '#0c0a09', suave: '#57534e', acento: '#2563EB', acentoTinta: '#ffffff', bom: '#15803d', ruim: '#b91c1c', claro: true },
   };
 
@@ -62,7 +62,7 @@
 
   M.aplicarEstilo = (est) => {
     const e = Object.assign({}, PADRAO, window.ESTILO || {}, est || {});
-    const p = M.PALETAS[e.paleta] || M.PALETAS.inema;
+    const p = M.PALETAS[e.paleta] || M.PALETAS.arckhe;
     const r = document.documentElement.style;
     for (const [k, v] of Object.entries(p)) if (typeof v === 'string') r.setProperty('--' + k, v);
     r.setProperty('--fonte-titulo', `'${e.fonteTitulo}', system-ui, sans-serif`);

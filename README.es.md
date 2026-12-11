@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Biblioteca de motion con IA: tú grabas, la IA edita a tu estilo](guia/assets/banner-es.jpg)](https://inematds.github.io/biblioteca-motion-ia/guia/es/)
+[![Biblioteca de motion con IA: tú grabas, la IA edita a tu estilo](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-biblioteca-motion-ia/guia/es/)
 
 ## Qué es
 
@@ -14,8 +14,8 @@ suscripción a Claude o a Codex: pegas una solicitud y la IA hace el resto, pidi
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/biblioteca-motion-ia/guia/es/** ·
-¿quieres verlo sin instalar? [abre la pestaña de estilos](https://inematds.github.io/biblioteca-motion-ia/estilos.html) ·
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-biblioteca-motion-ia/guia/es/** ·
+¿quieres verlo sin instalar? [abre la pestaña de estilos](https://linnoff88-dev.github.io/arckhe-biblioteca-motion-ia/estilos.html) ·
 construir desde cero: [PLAYBOOK.md](PLAYBOOK.md) (en portugués)
 
 Tú grabas hablando. La IA recorta, elige el gráfico adecuado para cada idea y arma, **a tu estilo**.
@@ -24,7 +24,7 @@ completar y renderizar. Este kit trae la biblioteca lista (13 plantillas), una *
 elijas tu look entre 30 pares de fuentes, 8 paletas, 5 fondos y 5 tarjetas, el **renderizador** que genera
 MP4, un **recortador** basado en el habla y las 6 solicitudes para que la IA haga todo esto en tu video.
 
-> Kit hermano: [claude-edita-seu-video](https://github.com/inematds/claude-edita-seu-video) cubre el recorte, el
+> Kit hermano: [claude-edita-seu-video](https://github.com/linnoff88-dev/claude-edita-seu-video) cubre el recorte, el
 > b-roll y el sonido en detalle. Este cubre la biblioteca de gráficos y el gusto.
 
 ## Empieza pegando esto en Claude Code (o en Codex), abierto en esta carpeta
@@ -100,4 +100,4 @@ o, en el render, `--dados dados.json`.
 
 ## Licencia
 
-MIT. Contenido abierto y gratuito — [INEMA.CLUB](https://inema.club).
+MIT. Contenido abierto y gratuito — [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-biblioteca-motion-ia).

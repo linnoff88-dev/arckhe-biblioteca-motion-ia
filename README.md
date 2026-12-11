@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Biblioteca de motion com IA: você grava, a IA edita no seu estilo](guia/assets/banner.jpg)](https://inematds.github.io/biblioteca-motion-ia/guia/)
+[![Biblioteca de motion com IA: você grava, a IA edita no seu estilo](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-biblioteca-motion-ia/guia/)
 
 ## O que é
 
@@ -14,8 +14,8 @@ assinatura do Claude ou do Codex: você cola um pedido e a IA faz o resto, pedin
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/biblioteca-motion-ia/guia/** ·
-quer ver sem instalar? [abra a aba de estilos](https://inematds.github.io/biblioteca-motion-ia/estilos.html) ·
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-biblioteca-motion-ia/guia/** ·
+quer ver sem instalar? [abra a aba de estilos](https://linnoff88-dev.github.io/arckhe-biblioteca-motion-ia/estilos.html) ·
 construir do zero: [PLAYBOOK.md](PLAYBOOK.md)
 
 Você grava falando. A IA corta, escolhe o gráfico certo para cada ideia e monta, **no seu estilo**.
@@ -24,7 +24,7 @@ preencher e renderizar. Este kit traz a biblioteca pronta (13 modelos), uma **ab
 escolher o seu visual entre 30 pares de fontes, 8 paletas, 5 fundos e 5 cartões, o **renderizador** que vira
 MP4, um **cortador** pela fala e os 6 pedidos para a IA fazer tudo isso no seu vídeo.
 
-> Kit irmão: [claude-edita-seu-video](https://github.com/inematds/claude-edita-seu-video) cobre o corte, o
+> Kit irmão: [claude-edita-seu-video](https://github.com/linnoff88-dev/claude-edita-seu-video) cobre o corte, o
 > b-roll e o som em detalhe. Este aqui cobre a biblioteca de gráficos e o gosto.
 
 ## Comece colando isto no Claude Code (ou no Codex), aberto nesta pasta
@@ -100,4 +100,4 @@ ou, no render, `--dados dados.json`.
 
 ## Licença
 
-MIT. Conteúdo aberto e gratuito — [INEMA.CLUB](https://inema.club).
+MIT. Conteúdo aberto e gratuito — [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-biblioteca-motion-ia).

@@ -1,6 +1,6 @@
 # PLAYBOOK — Biblioteca de motion com IA, da pasta vazia ao kit funcionando
 
-> Roadmap (o que entender): [guia](https://inematds.github.io/biblioteca-motion-ia/guia/) ·
+> Roadmap (o que entender): [guia](https://linnoff88-dev.github.io/arckhe-biblioteca-motion-ia/guia/) ·
 > Kit (pronto para usar): este repositório · Playbook (como construir): este arquivo.
 
 ## 1. O que você vai construir
@@ -59,7 +59,7 @@ meu-kit/
 
 ## 4. Passos
 
-> Atalho: `git clone https://github.com/inematds/biblioteca-motion-ia meu-kit` traz tudo pronto. Os passos abaixo
+> Atalho: `git clone https://github.com/linnoff88-dev/arckhe-biblioteca-motion-ia meu-kit` traz tudo pronto. Os passos abaixo
 > mostram como cada peça é construída e conferida, para você entender, adaptar ou refazer com a sua IA.
 
 ### Passo 1 — Pastas e ferramentas · 🧠 você
@@ -105,7 +105,7 @@ Todo o visual sai de variáveis (`--bg`, `--tinta`, `--acento`, `--fonte-titulo`
 `biblioteca/estilo.js` (conteúdo completo):
 ```js
 // estilo.js — o seu estilo. Gere um novo na aba estilos.html ("Copiar meu estilo") e cole aqui.
-window.ESTILO = { paleta: 'inema', fundo: 'grao', cartao: 'elevado', fonteTitulo: 'Sora', fonteTexto: 'Inter', webcam: false };
+window.ESTILO = { paleta: 'arckhe', fundo: 'grao', cartao: 'elevado', fonteTitulo: 'Sora', fonteTexto: 'Inter', webcam: false };
 ```
 
 ### Passo 4 — O primeiro modelo · 🤖 IA
@@ -247,4 +247,4 @@ O kit roda sob demanda: não tem timer. Para uma fila de vídeos (equipe, volume
 
 - Troque `estilo.js` pelo estilo da sua marca (ou de cada cliente) e mantenha uma pasta de modelos por marca.
 - Para vertical (9:16), crie um palco 1080×1920 numa cópia do `estilo.css` e ajuste o `viewport` do renderizador.
-- Junte com o kit irmão [claude-edita-seu-video](https://github.com/inematds/claude-edita-seu-video) para b-roll e som.
+- Junte com o kit irmão [claude-edita-seu-video](https://github.com/linnoff88-dev/claude-edita-seu-video) para b-roll e som.

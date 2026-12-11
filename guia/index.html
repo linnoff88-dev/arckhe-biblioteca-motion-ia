@@ -5,13 +5,14 @@
 -->
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Biblioteca de motion com IA: você grava, a IA edita no seu estilo</title>
-<meta content="Kit grátis do INEMA. Você escolhe o seu visual numa aba de estilos e grava falando; a IA corta as pausas e os erros, encaixa um gráfico animado em cada ideia e monta o vídeo no seu estilo." name="description"/>
+<meta content="Kit grátis do ARCKHÉ AI. Você escolhe o seu visual numa aba de estilos e grava falando; a IA corta as pausas e os erros, encaixa um gráfico animado em cada ideia e monta o vídeo no seu estilo." name="description"/>
 <meta content="Biblioteca de motion com IA" property="og:title"/>
-<meta content="Você grava falando. A IA monta os gráficos. No seu estilo. Kit grátis no inema.club, direto na internet." property="og:description"/>
-<meta content="https://inematds.github.io/biblioteca-motion-ia/guia/assets/banner.jpg" property="og:image"/>
+<meta content="Você grava falando. A IA monta os gráficos. No seu estilo. Kit grátis no arckhe, direto na internet." property="og:description"/>
+<meta content="https://linnoff88-dev.github.io/arckhe-biblioteca-motion-ia/guia/assets/banner.jpg" property="og:image"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
@@ -19,19 +20,19 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206;      /* amarelo como preenchimento + letra sobre ele */
-    --amb-t:#FACC15;                      /* amarelo como letra: só no escuro */
-    --link:#FACC15; --foco:#FACC15;
-    --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1;
+    --fill:#6C67BD; --tinta:#0a0a14;      /* amarelo como preenchimento + letra sobre ele */
+    --amb-t:#6C67BD;                      /* amarelo como letra: só no escuro */
+    --link:#6C67BD; --foco:#6C67BD;
+    --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309;
+    --amb-t:#1a1a22; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   *{box-sizing:border-box}
@@ -41,7 +42,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
@@ -53,7 +54,7 @@
   .topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .lang{display:inline-flex;gap:2px}
   .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
   .lang a.on{color:var(--txt);background:var(--bg2)}
@@ -62,11 +63,11 @@
   .hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center;padding-top:40px;padding-bottom:56px}
   .hero h1{letter-spacing:-.03em}
   .nome{display:inline-block;font:800 .9375rem/1.2 Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px}
-  body.light .nome{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .25em}
+  body.light .nome{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .25em}
   .manchete{display:block;font-size:clamp(2.3rem,5.2vw,3.6rem);font-weight:800;line-height:1.04}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.09rem,1.5vw,1.22rem);line-height:1.55;margin-top:18px;max-width:33em}
   .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -159,7 +160,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -196,7 +197,7 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .vigia{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(1.1rem,2vw,1.35rem)/1.1 Sora,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{font-size:clamp(2.1rem,4.6vw,3.2rem)}
   .banner{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35)}
   .banner img,.largo img,.pub img{display:block;width:100%;height:auto}
@@ -278,12 +279,12 @@
   .lnk{stroke:var(--mut);stroke-width:2;opacity:.45;stroke-dasharray:3 5}
   .lb{font:600 11.5px Sora,sans-serif;fill:var(--mut)}
   .ping{font:700 12px Sora,sans-serif;fill:var(--amb)}
-  body.light .ping{fill:#854d0e}
-  .tok{fill:var(--amb)} body.light .tok{fill:#EAB308}
+  body.light .ping{fill:#6C67BD}
+  .tok{fill:var(--amb)} body.light .tok{fill:#6C67BD}
   .ring{fill:none;stroke:var(--amb);stroke-width:2;opacity:0}
   .falha{font:600 11.5px Sora,sans-serif;fill:var(--bad)}  /* v2.2: duas imagens à direita no topo (banner ao lado do título, hero ao lado do botão) */
-  :root{--amb:#FACC15;--bad:#F0918A;--nd:#1b1b24;--ndon:#2a2410}
-  body.light{--amb:#a16207;--bad:#A83426;--nd:#ffffff;--ndon:#FEF9C3}
+  :root{--amb:#6C67BD;--bad:#F0918A;--nd:#1b1b24;--ndon:#2a2410}
+  body.light{--amb:#6C67BD;--bad:#A83426;--nd:#ffffff;--ndon:#6C67BD}
   .hero .wrap{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:center}
   .h-top{grid-area:top}.h-bot{grid-area:bot}
   .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35)}
@@ -363,13 +364,13 @@
   .largo-v figcaption{font-size:.9rem;color:var(--mut);margin-top:8px}
   @media (max-width:860px){.jeito-l{grid-template-columns:1fr}}
 </style>
-<link href="https://inematds.github.io/biblioteca-motion-ia/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/biblioteca-motion-ia/guia/en/" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/biblioteca-motion-ia/guia/es/" hreflang="es" rel="alternate"/></head>
+<link href="https://linnoff88-dev.github.io/arckhe-biblioteca-motion-ia/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-biblioteca-motion-ia/guia/en/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-biblioteca-motion-ia/guia/es/" hreflang="es" rel="alternate"/></head>
 <body>
 <div class="topo"><div class="wrap">
 <span class="marca">
-<a class="inema" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-biblioteca-motion-ia" rel="noopener" target="_blank">ARCKHÉ AI</a>
 <span aria-hidden="true" class="sep">-</span>
-<a class="pro" href="https://inema.pro" rel="noopener" target="_blank">PRO</a>
+<a class="pro" href="https://arckhe.pro" rel="noopener" target="_blank">PRO</a>
 </span>
 <nav aria-label="Seções" class="menu">
 <a href="#jeitos">4 peças</a><a href="#importantes">Questões</a><a href="#comecar">Na prática</a><a href="#video">Vídeos</a><a href="#prova">Medido</a>
@@ -394,7 +395,7 @@
 <div class="cta">
 <a class="btn" href="#comecar" id="copiarTopo">Copiar o pedido e começar
         <svg aria-hidden="true" height="18" viewbox="0 0 24 24" width="18"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"></path></svg></a>
-<a class="btn ghost" href="https://inematds.github.io/biblioteca-motion-ia/estilos.html" rel="noopener" target="_blank">Abrir a aba de estilos</a>
+<a class="btn ghost" href="https://linnoff88-dev.github.io/arckhe-biblioteca-motion-ia/estilos.html" rel="noopener" target="_blank">Abrir a aba de estilos</a>
 </div>
 <ul class="fatos">
 <li><svg aria-hidden="true" height="18" viewbox="0 0 24 24" width="18"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6"></path></svg><span>Kit grátis e aberto. Sem saber programar: você cola um pedido.</span></li>
@@ -632,13 +633,13 @@
 <button class="btn" id="copiar" type="button">
 <svg aria-hidden="true" height="18" viewbox="0 0 24 24" width="18"><rect fill="none" height="12" rx="2.5" stroke="currentColor" stroke-width="2" width="12" x="8" y="8"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" fill="none" stroke="currentColor" stroke-width="2"></path></svg><span id="copiarTxt">Copiar o pedido</span></button>
 </div>
-<pre id="pedidoTxt">Leia o repositório https://github.com/inematds/biblioteca-motion-ia (o README e a pasta prompts). Depois me pergunte que tipo de vídeo eu gravo e com que frequência, e abra a aba de estilos (online: https://inematds.github.io/biblioteca-motion-ia/estilos.html) para eu escolher o meu visual. Explique, em linguagem simples, o que cada um dos 6 passos faria no meu caso e quanto tempo de edição eu deixaria de gastar. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe o kit, instale o que faltar, grave o meu estilo, faça uma prévia dos 13 gráficos e me mostre uma folha com um quadro de cada; depois corte uma gravação minha, encaixe um gráfico em cada ideia e me mostre o vídeo montado para eu revisar antes de exportar.</pre>
+<pre id="pedidoTxt">Leia o repositório https://github.com/linnoff88-dev/arckhe-biblioteca-motion-ia (o README e a pasta prompts). Depois me pergunte que tipo de vídeo eu gravo e com que frequência, e abra a aba de estilos (online: https://linnoff88-dev.github.io/arckhe-biblioteca-motion-ia/estilos.html) para eu escolher o meu visual. Explique, em linguagem simples, o que cada um dos 6 passos faria no meu caso e quanto tempo de edição eu deixaria de gastar. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe o kit, instale o que faltar, grave o meu estilo, faça uma prévia dos 13 gráficos e me mostre uma folha com um quadro de cada; depois corte uma gravação minha, encaixe um gráfico em cada ideia e me mostre o vídeo montado para eu revisar antes de exportar.</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
-<div class="bloco"><h3>Quer ver sem instalar?</h3><p class="mut">A aba de estilos funciona direto no navegador: <a href="https://inematds.github.io/biblioteca-motion-ia/estilos.html" rel="noopener" target="_blank">abra e teste os estilos</a>. Nada é enviado; a escolha fica só no seu navegador.</p></div>
-<div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador: é uma pasta de arquivos que a sua IA baixa e prepara. Está no repositório <a href="https://github.com/inematds/biblioteca-motion-ia" rel="noopener" target="_blank">github.com/inematds/biblioteca-motion-ia</a>.</p></div>
-<div class="bloco"><h3>É técnico?</h3><p class="mut">O que instalar, os comandos e cada arquivo estão no <a href="https://github.com/inematds/biblioteca-motion-ia#readme" rel="noopener" target="_blank">manual técnico (README)</a>. Para construir tudo do zero, passo a passo, veja o <a href="https://github.com/inematds/biblioteca-motion-ia/blob/main/PLAYBOOK.md" rel="noopener" target="_blank">roteiro de construção (playbook)</a>.</p></div>
+<div class="bloco"><h3>Quer ver sem instalar?</h3><p class="mut">A aba de estilos funciona direto no navegador: <a href="https://linnoff88-dev.github.io/arckhe-biblioteca-motion-ia/estilos.html" rel="noopener" target="_blank">abra e teste os estilos</a>. Nada é enviado; a escolha fica só no seu navegador.</p></div>
+<div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador: é uma pasta de arquivos que a sua IA baixa e prepara. Está no repositório <a href="https://github.com/linnoff88-dev/arckhe-biblioteca-motion-ia" rel="noopener" target="_blank">github.com/linnoff88-dev/arckhe-biblioteca-motion-ia</a>.</p></div>
+<div class="bloco"><h3>É técnico?</h3><p class="mut">O que instalar, os comandos e cada arquivo estão no <a href="https://github.com/linnoff88-dev/arckhe-biblioteca-motion-ia#readme" rel="noopener" target="_blank">manual técnico (README)</a>. Para construir tudo do zero, passo a passo, veja o <a href="https://github.com/linnoff88-dev/arckhe-biblioteca-motion-ia/blob/main/PLAYBOOK.md" rel="noopener" target="_blank">roteiro de construção (playbook)</a>.</p></div>
 </div>
 </div></div></section>
 <!-- ========== VÍDEOS ========== -->
@@ -647,7 +648,7 @@
 <h2>Prefere assistir?</h2>
 <!-- VIDEO: entra o explicavideo do projeto quando publicado -->
 <div class="videos v1">
-<figure class="largo-v"><a href="https://inematds.github.io/biblioteca-motion-ia/estilos.html" rel="noopener" target="_blank"><img alt="A aba de estilos" loading="lazy" src="assets/aba-estilos-poster.jpg"/><span aria-hidden="true" class="play">▶</span></a><figcaption>O vídeo explicativo sai em breve. Enquanto isso, abra a aba de estilos e teste.</figcaption></figure>
+<figure class="largo-v"><a href="https://linnoff88-dev.github.io/arckhe-biblioteca-motion-ia/estilos.html" rel="noopener" target="_blank"><img alt="A aba de estilos" loading="lazy" src="assets/aba-estilos-poster.jpg"/><span aria-hidden="true" class="play">▶</span></a><figcaption>O vídeo explicativo sai em breve. Enquanto isso, abra a aba de estilos e teste.</figcaption></figure>
 </div>
 </div></section>
 <!-- ========== MEDIDO ========== -->
@@ -670,22 +671,22 @@
 <details><summary>Preciso programar?</summary><p>Não. Você cola o pedido e a IA faz a parte de código. Você grava, escolhe o estilo e revisa.</p></details>
 <details><summary>Custa alguma coisa?</summary><p>O kit é grátis e aberto. A IA trabalha pela sua assinatura do Claude ou do Codex. Fazer o vídeo no seu computador não custa nada a mais.</p></details>
 <details><summary>Por que gráfico em página da web, e não num programa de edição?</summary><p>Porque a IA escreve página da web muito bem. Ela consegue criar, corrigir e preencher o gráfico sozinha, e o mesmo gráfico serve para qualquer vídeo, só trocando os textos.</p></details>
-<details><summary>Já uso outro kit de edição com IA. Qual a diferença?</summary><p>O kit irmão <a href="https://github.com/inematds/claude-edita-seu-video" rel="noopener" target="_blank">claude-edita-seu-video</a> cuida do corte, das imagens de apoio e do som em detalhe. Este cuida dos gráficos animados e do seu estilo. Os dois se completam.</p></details>
+<details><summary>Já uso outro kit de edição com IA. Qual a diferença?</summary><p>O kit irmão <a href="https://github.com/linnoff88-dev/claude-edita-seu-video" rel="noopener" target="_blank">claude-edita-seu-video</a> cuida do corte, das imagens de apoio e do som em detalhe. Este cuida dos gráficos animados e do seu estilo. Os dois se completam.</p></details>
 <details><summary>Dá para trabalhar com isso?</summary><p>Dá. O kit traz um texto sobre isso: montar o sistema de edição para canais e empresas (biblioteca no estilo da marca, corte automático e receita da IA) vale mais do que vender horas de edição.</p></details>
 </div>
 </div></div></section>
 <!-- ========== FECHO ========== -->
 <section class="fecho"><div class="wrap">
 <h2>E você: qual parte da edição come mais o seu tempo hoje?</h2>
-<p>Conte para a gente no <a href="https://inema.club/#telegram" rel="noopener" target="_blank">grupo do INEMA no Telegram</a> e veja outros kits grátis no <a href="https://inema.club" rel="noopener" target="_blank">inema.club</a>, direto na internet.</p>
+<p>Conte para a gente no <a href="https://arckhe/#telegram" rel="noopener" target="_blank">grupo do ARCKHÉ AI no Telegram</a> e veja outros kits grátis no <a href="https://linnoff88-dev.github.io/arckhe-biblioteca-motion-ia" rel="noopener" target="_blank">arckhe</a>, direto na internet.</p>
 <div class="cta"><a class="btn" href="#comecar">Ir para o pedido</a></div>
 </div></section>
 </main>
 <footer><div class="wrap">
 <nav aria-label="Rodapé">
-<span>Biblioteca de motion com IA · kit do INEMA</span>
-<a class="inema" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
-<a href="https://github.com/inematds/biblioteca-motion-ia" rel="noopener" target="_blank">GitHub</a>
+<span>Biblioteca de motion com IA · kit do ARCKHÉ AI</span>
+<a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-biblioteca-motion-ia" rel="noopener" target="_blank">ARCKHÉ AI</a>
+<a href="https://github.com/linnoff88-dev/arckhe-biblioteca-motion-ia" rel="noopener" target="_blank">GitHub</a>
 </nav>
 <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>
